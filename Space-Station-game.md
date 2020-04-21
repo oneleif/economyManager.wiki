@@ -20,3 +20,4 @@
 ## Notes
 - a board of all the pilots that you can choose from
 - an auction house of ships with stats
+- start a robot manufacturing division to make crew members
