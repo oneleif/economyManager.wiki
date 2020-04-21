@@ -14,7 +14,7 @@ Like humans evolved from primates, these guys evolved from snails in their home 
 
 Helicid culture is dominated by trade, whether it be of land, resources, or even other tribe members. They have a reputation as traders and merchants. Due to the Helicids not being physically adept, they tend not to be violent, and can even seem overly-pacifistic and cowardly to other, more militant species. The helicid homeworld is remarkable for having done away with warfare as an institution of the state, as the helicids lack the romantic view of war found in the galaxy's more aggressive species. They think aggression is pointless and everything can be worked out in a profitable deal.
 
-**A.I.s (robots)*** 
+**A.I.s (robots)**
 
 Basically a race of machines built by the Helicids for deep space labour that developed self awareness and rebelled. They're super logical and efficient. They want to be seen as equals to other races. For example ,they have no sense of humor or irony or anything like that but they're constantly trying cause they wanna fit in so they make these weird jokes that no one gets or or they have little sense of tact. They really wanna fit in and be seen as "no different from the organic based life forms”.
 
