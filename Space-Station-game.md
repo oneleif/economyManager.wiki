@@ -14,3 +14,4 @@
 
 ## pilots
 - pilots have resumes with passive stat bonuses (bonus mission rewards, mission completion rewards)
+- instead of pilots you could build crews for a mission to build synergies for a mission
