@@ -25,3 +25,6 @@
 - as you conquer a whole area, it becomes one button
 - go to 3rd world planets and build the infrastructure yourself
 - should have some sort of visual change
+
+## Games for inspiration
+- idle miner
