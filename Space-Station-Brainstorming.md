@@ -26,6 +26,7 @@
 - go to 3rd world planets and build the infrastructure yourself
 - should have some sort of visual change
 - UI updates as you get more money (start off in a shack and go to a freighter)
+- could split mail into story and alerts
 
 ## Games for inspiration
 - idle miner
