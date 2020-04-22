@@ -23,3 +23,5 @@
 - start a robot manufacturing division to make crew members
 - start in a city, have to own all of the businesses in the city, then own all of the businesses in a state, country, world,galaxy, quadrant, universe, etc
 - as you conquer a whole area, it becomes one button
+- go to 3rd world planets and build the infrastructure yourself
+- should have some sort of visual change
