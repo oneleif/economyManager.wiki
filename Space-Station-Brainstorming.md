@@ -28,6 +28,7 @@
 - UI updates as you get more money (start off in a shack and go to a freighter)
 - could split mail into story and alerts
 - daily/weekly events
+- have a star map, that let's you see all of the routes on a giant map
 
 ## Games for inspiration
 - idle miner
