@@ -71,6 +71,14 @@ An emperor would come from one island and, with the help of a navy and alliances
 
 Their naval tradition has served them well in the spacefaring age and as soon as they could build spaceships, they built a navy to “conquer the stars”, but their imperialistic tendencies did not sit well with other species and they quickly found themselves in a war with the Vesta, who were able to push them back and force them into a peace agreement.
 
+**Helmet Guys**
+
+They are the oldest race in the galaxy but now there are only a few left. They always wear helmets and space suits and no one knows what they look like and are never seen in groups of more than 3 at a time. They make the other races kind of nervous but they keep to themselves so people just tolerate them. They almost never speak to other races and when they do it sounds like a synthy voice processor because they don’t speak with sounds to each other and they only VERY occasionally do business with other species, and their deals make no sense to outsiders. They’ll trade incredibly precious materials for seemingly useless junk, causing some traders to stay away because it’s “too good to be true”. No one knows where their home system is, or really anything about them at all.
+
+_Design Reference:_
+_The forerunners from Mass Effect, the Breen from Star Trek and Daft Punk_
+
+
 **Vesta** 
 
 Generally very stoic and calm, ethereal, other races can sometimes see them as snobbish. All their art is amazing so they're always dressed immaculately but because of this sense of discipline they have a pretty strong military too. 
