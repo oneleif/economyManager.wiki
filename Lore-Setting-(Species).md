@@ -51,6 +51,9 @@ They identify by their serial/license numbers like ORL-2007 or AJM-7251 but also
 
 As they were built for deep space labour, the ships they’ve designed for themselves don’t have cabins or interiors with life support, they latch on to big engines that are attached to cargo modules like R2-D2 and just kind of “ride” them, like bikes.
 
+_Design Reference:_
+_Brian Sum’s mech designs. Obviously I don’t want to rip him off but the idea for a race of deep space labour machines did come from following his work for years. Being about 200 years old in general too, they wouldn’t look pristine and there’d be some dents or rust or parts that have been swapped out._
+
 
 **Oshunians** 
 
@@ -70,6 +73,8 @@ This is also why they developed as a seafaring species, building vast navies to 
 An emperor would come from one island and, with the help of a navy and alliances, would sail to conquer others. Today, the oshunian world is governed by a high council whose representatives come from “nations” descended from these old empires, powerful clans and regional tribes, and the role of “emperor” is given to an elected official. He is mainly a representative, as the council makes the decisions and passes laws, like a president and congress.
 
 Their naval tradition has served them well in the spacefaring age and as soon as they could build spaceships, they built a navy to “conquer the stars”, but their imperialistic tendencies did not sit well with other species and they quickly found themselves in a war with the Vesta, who were able to push them back and force them into a peace agreement.
+
+_Design reference: the “Lilties” from FInal Fantasy Crystal Chronicles or Ghus from Saga. They incorporate old medieval armor into their everyday clothes as the fashion in Tiamat has evolved from their bellicose past. Now armour (or bits of it) is used as part of formal attire though young oshunians have been known to incorporate it into trendy looks too. _
 
 **Helmet Guys**
 
