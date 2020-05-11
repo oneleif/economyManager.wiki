@@ -74,7 +74,7 @@ An emperor would come from one island and, with the help of a navy and alliances
 
 Their naval tradition has served them well in the spacefaring age and as soon as they could build spaceships, they built a navy to “conquer the stars”, but their imperialistic tendencies did not sit well with other species and they quickly found themselves in a war with the Vesta, who were able to push them back and force them into a peace agreement.
 
-_Design reference: the “Lilties” from FInal Fantasy Crystal Chronicles or Ghus from Saga. They incorporate old medieval armor into their everyday clothes as the fashion in Tiamat has evolved from their bellicose past. Now armour (or bits of it) is used as part of formal attire though young oshunians have been known to incorporate it into trendy looks too. _
+_Design reference: the “Lilties” from FInal Fantasy Crystal Chronicles or Ghus from Saga. They incorporate old medieval armor into their everyday clothes as the fashion in Tiamat has evolved from their bellicose past. Now armour (or bits of it) is used as part of formal attire though young oshunians have been known to incorporate it into trendy looks too._
 
 **Helmet Guys**
 
