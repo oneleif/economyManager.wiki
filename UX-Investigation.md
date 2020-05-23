@@ -7,3 +7,7 @@
 
 ## UI
 - should be responsive for mobile
+
+## Platforms
+- steam
+- itch.io
