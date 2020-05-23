@@ -6,7 +6,8 @@
 - speedrun/ or calculating the optimal route for upgrades
 
 ## UI
-- should be responsive for mobile
+- focus on just desktop for now
+- should be responsive for mobile (later on)
 
 ## Platforms
 - steam
