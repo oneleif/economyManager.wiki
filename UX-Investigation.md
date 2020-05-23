@@ -4,3 +4,6 @@
 ## Playstyles
 - casual
 - speedrun/ or calculating the optimal route for upgrades
+
+## UI
+- should be responsive for mobile
