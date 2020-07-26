@@ -3,13 +3,9 @@
 
 **Humans **
 
-The excitement of space exploration has died down, kind of like the gold rush in old times. Everyone was really excited about expanding into space, building colonies and finding opportunity and adventure but that died down quickly when we realised we're still jerks and getting on a rocket didn't change a damn thing.
+The excitement of space exploration has died down, kind of like the gold rush in old times. Everyone was really excited about expanding into space, building colonies and finding opportunity and adventure but that died down quickly when we realised we're still jerks and getting on a rocket didn't change a damn thing. Most humans are now born off earth, in colonies set up on other planets in the solar system and space stations.
 
 Earth still exists but it’s a bit of a dump now as it’s mostly run by megacorporations. It all started there but now it’s a bit run down like old town centers that become a bit dodgy and crime ridden not unlike a cyberpunk dystopia. Alien tourists still go there to see the sights and famous human landmarks like: “this, children, was the birthplace of McDonald’s” (which has grown and expanded across the galaxy). Other species have a dim view of human beings, despite our ability to adapt and evolve to survive anything (or maybe even because of that) we’re seen as cockroaches of the galaxy.  As a species, we’ve also taken to transhumanism, which is the practice of enhancing yourself through technology. It’s become common practice and it is rare to find a human without augmentation marks of some kind on their body.
-
-_Design Reference:_
-_The "cool future suits" of Cowboy Bebop. I love this very 90s idea of what the future was gonna look like but with a little bit of cyberpunk thrown in, glowy bits on the inside of jackets, bionic augmentation marks, etc..._
-
 
 
 **Helicids**
@@ -51,13 +47,10 @@ They identify by their serial/license numbers like ORL-2007 or AJM-7251 but also
 
 As they were built for deep space labour, the ships they’ve designed for themselves don’t have cabins or interiors with life support, they latch on to big engines that are attached to cargo modules like R2-D2 and just kind of “ride” them, like bikes.
 
-_Design Reference:_
-_Brian Sum’s mech designs. Obviously I don’t want to rip him off but the idea for a race of deep space labour machines did come from following his work for years. Being about 200 years old in general too, they wouldn’t look pristine and there’d be some dents or rust or parts that have been swapped out._
-
 
 **Oshunians** 
 
-This is a fierce warrior race like the Klingons in Star Trek or the Krogan in Mass Effect and they used to command a vast empire. They're short tempered and their honor is very important to them so "duels of honor" (like old-timey pistol or sword duels on Earth) are still common. They're always getting into bar fights, or telling old war stories and showing scars. Despite all this, they're not jerks: if you prove your worth or honor or toughness in a fight they'll become friends with you real quick. 
+This is a fierce warrior race like the Klingons in Star Trek or the Krogan in Mass Effect and they used to command a vast empire. They're short-tempered and their honour is very important to them so "duels of honor" (like old-timey pistol or sword duels on Earth) are still common. They're always getting into bar fights, or telling old war stories and showing scars. Despite all this, they're not jerks: if you prove your worth or honor or toughness in a fight they'll become friends with you real quick. 
 
 They are also quite small and they look adorable, something that really annoys them when other races point it out. They’re still really strong and can kill a grown human with their bare hands easily, they just look really cute and cuddly at the same time. 
 
@@ -68,25 +61,34 @@ Their homeworld of Tiamat is covered in vast oceans with bits of harsh rocky ter
 With little space for mass agriculture, their culture evolved around fishing and marine hunting, and boasting and asserting yourself by bringing in the bigger quarry for your family or tribe was a common way to assert dominance and status. 
 As a coming of age ritual, an oshunian would have to bring in something big enough to feed their family, proving they can go out in the world and start a family. Often in succession disputes, this is how tribal chiefs were chosen. Nowadays the ritual is mainly symbolic, though more traditional families still adhere to real hunting.
 
-This is also why they developed as a seafaring species, building vast navies to go from island to island to conquer and establish power and ownership of resources like ore and precious metals in the vast, mineral rich caves. The “sweetwater tribes” are the minority but are generally wealthier, having gained access to the mineral caves earlier and developed small scale fish farms in inland lakes and pools, therefore creating a bit of a class divide in earlier oshunian society. Some animosity still remains, with saltwater oshunians regarding their sweetwater counterparts as snobbish, elitist and soft pansies, and sweetwater oshunians regarding saltwater dwellers as oafish and crude (to other species though, they’re all tough). Personal strength and combat skills are also very important in oshunian culture, not only because of the “I got the bigger fish” culture mentioned previously, but because after the initial naval battles between crews and their ships, there usually comes boarding said ships or landing on shores, so powerful and shrewd warriors are valued in their society, and having evolved to kill things bigger than them, they are fierce, with many disputes being settled in duels of honor. Brawls are also common and seen as a natural, even healthy way to resolve conflicts. A large culture of piracy also manifested because of this. As many early oshunians turned to sailing as a career at some point in their lives, piracy is not that much of a leap, and many pirate clans exist to this day.
+This is also why they developed as a seafaring species, building vast navies to go from island to island to conquer and establish power and ownership of resources like ore and precious metals in the vast, mineral-rich caves. The “sweetwater tribes” are the minority but are generally wealthier, having gained access to the mineral caves earlier and developed small scale fish farms in inland lakes and pools, therefore creating a bit of a class divide in earlier oshunian society. Some animosity still remains, with saltwater oshunians regarding their sweetwater counterparts as snobbish, elitist and soft pansies, and sweetwater oshunians regarding saltwater dwellers as oafish and crude (to other species though, they’re all tough). Personal strength and combat skills are also very important in oshunian culture, not only because of the “I got the bigger fish” culture mentioned previously, but because after the initial naval battles between crews and their ships, there usually comes boarding said ships or landing on shores, so powerful and shrewd warriors are valued in their society, and having evolved to kill things bigger than them, they are fierce, with many disputes being settled in duels of honour. Brawls are also common and seen as a natural, even healthy way to resolve conflicts. A large culture of piracy also manifested because of this. As many early oshunians turned to sailing as a career at some point in their lives, piracy is not that much of a leap, and many pirate clans exist to this day.
 
 An emperor would come from one island and, with the help of a navy and alliances, would sail to conquer others. Today, the oshunian world is governed by a high council whose representatives come from “nations” descended from these old empires, powerful clans and regional tribes, and the role of “emperor” is given to an elected official. He is mainly a representative, as the council makes the decisions and passes laws, like a president and congress.
 
 Their naval tradition has served them well in the spacefaring age and as soon as they could build spaceships, they built a navy to “conquer the stars”, but their imperialistic tendencies did not sit well with other species and they quickly found themselves in a war with the Vesta, who were able to push them back and force them into a peace agreement.
 
-_Design reference: the “Lilties” from FInal Fantasy Crystal Chronicles or Ghus from Saga. They incorporate old medieval armor into their everyday clothes as the fashion in Tiamat has evolved from their bellicose past. Now armour (or bits of it) is used as part of formal attire though young oshunians have been known to incorporate it into trendy looks too._
 
 **Helmet Guys**
 
 They are the oldest race in the galaxy but now there are only a few left. They always wear helmets and space suits and no one knows what they look like and are never seen in groups of more than 3 at a time. They make the other races kind of nervous but they keep to themselves so people just tolerate them. They almost never speak to other races and when they do it sounds like a synthy voice processor because they don’t speak with sounds to each other and they only VERY occasionally do business with other species, and their deals make no sense to outsiders. They’ll trade incredibly precious materials for seemingly useless junk, causing some traders to stay away because it’s “too good to be true”. No one knows where their home system is, or really anything about them at all.
 
-_Design Reference:_
-_The forerunners from Mass Effect, the Breen from Star Trek and Daft Punk_
 
 
 **Vesta** 
 
-Generally very stoic and calm, ethereal, other races can sometimes see them as snobbish. All their art is amazing so they're always dressed immaculately but because of this sense of discipline they have a pretty strong military too. 
+Generally very stoic and calm, ethereal, other races can sometimes see the Vesta as snobbish. They have a really rich culture and produce amazing art like epic 3 day long operas, painted murals that stretch for miles, a form of ballet so beautiful and intricate and difficult, that it consists of a single movement by 900 people and lasts only for 10 seconds. 
+All their art is amazing so they're always dressed immaculately but because of this sense of discipline, they have a pretty strong military too. They are tall slim creatures and I’m thinking of giving them tails maybe?
 
-They have a really rich culture and produce amazing art like incredible, epic works like 3 day long operas, painted murals that stretch for miles, a form of ballet so beautiful and intricate and difficult, that it consists of a single movement by 100 people and lasts only for 10 seconds. 
-But they are also dealing with a civil conflict in their home world for resources.
+The Vesta believe the universe runs on ideas. Before a building can exist it must first take shape in the mind of an architect and a person is only a collection of memories and desires. It is what drives their spirituality, their science and their art. They believe the 5th dimension is imagination, where we have mastery of time, space and matter. We can think up images, places, sounds, people, entire cities that stretch for kilometres, all inside this little space between our ears. We can give these things weight, texture, taste smell, anything, limited only by how imaginative and thorough we can be. We can build monuments and watch them become ruins and fall to dust thousands of years later because we control the 4th dimension here as well! We can revisit and get lost in memories, imagine potential futures, go back to specific key moments in our lives and make different decisions and THEN speculate on (and therefore create, at least in our minds) futures alternative to our own!
+This is why mental discipline is so valued in Vesta culture. Imagining a vast forest is impressive but if you can picture every tree in it, smell every leaf and know every creature living in it, then it becomes more real. 
+We can’t represent any of this in our physical 4D world, except through art and what we create. We can only express these constructs and ideas as “crude forms of art”. A painting of a place you remember or the blueprints for a building you want to make. A song that tries to capture and explain heartache or characters in a play that you wrote and gave personalities and problems to so they’d have to work out real-life problems.
+We, as crude 3-dimensional beings (we can’t even perceive time in a non-linear fashion so maybe we’re 3.5 dimensional?) treat it as art or imagination only because we don’t yet understand how to understand it as real because our definition of real is still very primitive.
+
+But they are also dealing with civil conflict in their homeworld for resources.
+Their homeworld consists of vast deserts and immense mountain ranges with oasis large enough to become small seas. There are naturally occurring gas pockets throughout the planet and due to harsh desert winds with thick clouds that can generate lightning, “firestorms” are natural disasters that can occur from time to time.
+
+**Yami**
+
+This species is a nomadic “caravan” comprised of gigantic beings roughly the size of small moons. They are millions of years old and mostly reside within nebulas, where they rest and feed and reproduce before they leave again in search of a new home in the nearest nebula. They communicate through body language, touching, micro facial expressions (not so micro to us) and a rudimentary form of telepathy. They were first encountered by human science vessels who proceeded to establish communications by mapping out their movements and expressions. No one (including the Yami) knows if they are naturally occurring life forms or if they were made.
+They have shown themselves to be friendly and even at times curious about other species but they rarely leave their current nebula or “caravan” alone. 
+Most vessels are now equipped with scanners and light signals that enable communication between them and the other galactic species
